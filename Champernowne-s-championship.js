@@ -15,3 +15,6 @@ For example:
   because a naïve solution will not be fast enough to compete in this championship!
   Invoke with precision, and be wary of rounding errors in the realms of enormity!
 */
+
+
+// Solution
