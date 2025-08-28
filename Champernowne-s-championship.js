@@ -28,3 +28,6 @@ function champernowneDigit(n) {
   a = a.toString();
   return parseInt(a[a.length-1-(total-n)%i])
 }
+
+
+// or
