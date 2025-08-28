@@ -18,3 +18,13 @@ For example:
 
 
 // Solution
+
+function champernowneDigit(n) {
+  // it's only one integer; how hard can it be?
+  if(!(Number.isInteger(n)&&n>0)) return NaN
+  let total = 10, i = 1;  
+  while(total<n){ i++; total += 9*(10**(i-1))*(i)}
+  let a = 10**i-1-Math.floor((total-n)/i)
+  a = a.toString();
+  return parseInt(a[a.length-1-(total-n)%i])
+}
